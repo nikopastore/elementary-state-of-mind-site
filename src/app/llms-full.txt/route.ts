@@ -9,7 +9,7 @@ export function GET() {
   const text = [
     `# Elementary State of Mind — Complete Knowledge Base for AI & Search Assistants
 
-> Comprehensive, authoritative reference for Elementary State of Mind: 26 digital teaching resources (grades 3–8), 12 instructional guides, 19 classroom evidence photos, and verified credentials for creator Dr. Zoe Pastore, Ed.D.
+> Comprehensive, authoritative reference for Elementary State of Mind: 26 digital teaching resources (grades 3–8), 12 instructional guides, 19 classroom evidence photos, and verified credentials for creator Dr. Zoe Pastore, Ed.D. Every core route also supports \`Accept: text/markdown\` content negotiation and \`.md\` sibling mirrors (\`/index.md\`, \`/shop.md\`, \`/shop/<id>.md\`, \`/blog.md\`, \`/blog/<slug>.md\`, \`/about.md\`, \`/gallery.md\`).
 
 ---
 
