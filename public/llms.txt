@@ -16,12 +16,18 @@
 
 ## Core Website Pages
 
-- [Homepage](https://www.elementarystateofmind.com): Featured resources, classroom gallery preview, and educator highlights
-- [The Shop (All 26 Resources)](https://www.elementarystateofmind.com/shop): Filterable catalog of lesson plans, writing packets, graphic organizers, classroom decor, and free downloads
-- [Classroom Photo Book](https://www.elementarystateofmind.com/gallery): 19 real classroom photographs showing Space Case Mock Trials, Friendsgiving tables, and music-driven CER analysis in action
-- [Teaching Blog (12 Guides)](https://www.elementarystateofmind.com/blog): Practical ELA, writing, novel study, and classroom leadership guides
-- [Meet the Teacher & FAQ](https://www.elementarystateofmind.com/about): Full bio, credentials, teaching philosophy, and common teacher questions
+- [Homepage](https://www.elementarystateofmind.com) ([.md](https://www.elementarystateofmind.com/index.md)): Featured resources, classroom gallery preview, and educator highlights
+- [The Shop (All 26 Resources)](https://www.elementarystateofmind.com/shop) ([.md](https://www.elementarystateofmind.com/shop.md)): Filterable catalog of lesson plans, writing packets, graphic organizers, classroom decor, and free downloads
+- [Classroom Photo Book](https://www.elementarystateofmind.com/gallery) ([.md](https://www.elementarystateofmind.com/gallery.md)): 19 real classroom photographs showing Space Case Mock Trials, Friendsgiving tables, and music-driven CER analysis in action
+- [Teaching Blog (12 Guides)](https://www.elementarystateofmind.com/blog) ([.md](https://www.elementarystateofmind.com/blog.md)): Practical ELA, writing, novel study, and classroom leadership guides
+- [Meet the Teacher & FAQ](https://www.elementarystateofmind.com/about) ([.md](https://www.elementarystateofmind.com/about.md)): Full bio, credentials, teaching philosophy, and common teacher questions
 - [Complete AI/LLM Documentation](https://www.elementarystateofmind.com/llms-full.txt): Full structured catalog of all 26 resources and all 12 articles
+
+## Markdown Mirrors & Content Negotiation
+
+- Every core route (`/`, `/shop`, `/shop/<id>`, `/blog`, `/blog/<slug>`, `/about`, `/gallery`) supports `Accept: text/markdown` content negotiation.
+- Append `.md` to any route (or `/index.md` for the homepage) to fetch its clean `text/markdown` mirror directly.
+- [Full Knowledge Base (llms-full.txt)](https://www.elementarystateofmind.com/llms-full.txt)
 
 ## High-Demand Teaching Resources (Direct Pages)
 
