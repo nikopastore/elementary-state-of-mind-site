@@ -1,0 +1,40 @@
+.note {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4.5vw, 4rem);
+  margin-top: 1.5rem;
+  padding: clamp(1.5rem, 4vw, 3.4rem);
+  scroll-margin-top: 115px;
+  background: linear-gradient(110deg, #edeafd, #faf8ff);
+  border: 1px solid #d5ceed;
+  border-radius: 16px;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--plum);
+  font: 700 .78rem/1.4 var(--font-heading);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.question {
+  margin-top: 1rem;
+  font: 500 clamp(2.2rem, 4.4vw, 3.8rem)/1.04 var(--font-editorial);
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.story { line-height: 1.62; }
+.story p + p { margin-top: .6rem; }
+.story .source { margin-top: 1rem; color: var(--plum); }
+.story .source:hover { color: var(--ink); }
+.source svg { flex: none; }
+.journal { display: block; margin-top: .35rem; color: var(--muted); font-size: .88rem; }
+
+@media (max-width: 760px) {
+  .note { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+}

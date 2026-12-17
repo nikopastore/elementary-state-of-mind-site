@@ -1,3 +1,4 @@
+import { teacherResearch } from "@/lib/teacherResearch";
 import { categoryLabels } from "@/components/ProductCard";
 import { faqs } from "@/lib/faqs";
 import { galleryPhotos } from "@/lib/galleryPhotos";
@@ -391,6 +392,12 @@ export function renderAboutMarkdown(): string {
     `- Canonical HTML: ${SITE_URL}/about`,
     `- Markdown Mirror: ${SITE_URL}/about.md`,
     `- TPT Storefront: ${TPT_STORE_URL} (4.95 / 5 stars across 43+ verified reviews)`,
+    "",
+    `## Doctoral research: ${teacherResearch.question}`,
+    "",
+    `${teacherResearch.summary} ${teacherResearch.citation}`,
+    "",
+    `[See ${teacherResearch.reference} in *${teacherResearch.article}*](${teacherResearch.url}) (${teacherResearch.journal}, reference 30).`,
     "",
     "## Education",
     "",

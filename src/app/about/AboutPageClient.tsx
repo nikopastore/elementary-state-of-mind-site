@@ -1,5 +1,7 @@
 import TeacherBio from '@/components/TeacherBio';
-import { ArrowUpRight, Award, Plus } from 'lucide-react';
+import { ArrowUpRight, Award, BookOpen, Plus } from 'lucide-react';
+import { teacherResearch } from '@/lib/teacherResearch';
+import styles from './research.module.css';
 import { faqs } from '@/lib/faqs';
 
 export const districtTeacherAward = '2026 ASU Prep District Teacher of the Year';
@@ -133,6 +135,35 @@ export default function AboutPageClient() {
               <ArrowUpRight size={14} aria-hidden="true" />
             </a>
           </div>
+        </div>
+      </section>
+
+      <section
+        id="research"
+        className={styles.note}
+        aria-labelledby="research-title"
+        data-reveal="panel"
+      >
+        <div>
+          <span className={styles.label}>
+            <BookOpen size={20} aria-hidden="true" />
+            Doctoral research
+          </span>
+          <h2 id="research-title" className={styles.question}>{teacherResearch.question}</h2>
+        </div>
+        <div className={styles.story}>
+          <p>{teacherResearch.summary}</p>
+          <p>{teacherResearch.citation}</p>
+          <a
+            className={`product-link ${styles.source}`}
+            href={teacherResearch.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>See Zoe’s citation ({teacherResearch.reference})</span>
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
+          <span className={styles.journal}><cite>{teacherResearch.article}</cite> · {teacherResearch.journal} · Ref. 30</span>
         </div>
       </section>
 
